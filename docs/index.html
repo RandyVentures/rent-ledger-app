@@ -3,12 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>RentLedger - Track rentals without spreadsheets</title>
-    <meta name="description" content="RentLedger helps landlords and self-managing investors track income, expenses, and property notes fast.">
-    <meta property="og:title" content="RentLedger - Track rentals without spreadsheets.">
-    <meta property="og:description" content="RentLedger keeps rental income, expenses, and property notes organized in one simple place.">
+    <title>Rental Manager - Rent, returns and Schedule E for landlords</title>
+    <meta name="description" content="Rental Manager is a rental portfolio tracker for landlords who self-manage. Rent, expenses, returns, and IRS Schedule E packets. One purchase, no subscription, works offline.">
+    <meta property="og:title" content="Rental Manager - Rent, returns and Schedule E for landlords">
+    <meta property="og:description" content="Track rent, expenses, and deductions per property, then hand your accountant a finished Schedule E packet. One-time purchase, no subscription, no account.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://randyventures.github.io/rent-ledger-app/">
+    <meta property="og:image" content="https://randyventures.github.io/rent-ledger-app/assets/01-dashboard.png">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,14 +19,14 @@
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#top">RentLedger</a>
+        <a class="brand" href="#top"><span class="brand-mark">RM</span>Rental Manager</a>
         <nav class="nav">
+          <a href="#why">Why it's different</a>
           <a href="#features">Features</a>
           <a href="#screenshots">Screenshots</a>
-          <a href="#how">How it works</a>
           <a href="#faq">FAQ</a>
         </nav>
-        <a class="btn ghost" href="mailto:randyventures06@gmail.com?subject=RentLedger%20Updates">Get updates</a>
+        <a class="btn primary" href="https://apps.apple.com/us/app/id6758280423">Download</a>
       </div>
     </header>
 
@@ -32,116 +34,135 @@
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">RentLedger for iOS</p>
-            <h1>Track rentals without spreadsheets.</h1>
+            <p class="eyebrow">For landlords who self-manage</p>
+            <h1>Know what your rentals actually earn.</h1>
             <p class="subhead">
-              RentLedger helps landlords and self-managing investors track income, expenses, and property notes fast.
+              Most rental apps tell you what came in this month. Rental Manager tells you whether the
+              deal is any good — and hands your accountant a finished Schedule E packet at tax time.
             </p>
             <div class="cta-group">
-              <a class="btn primary" href="mailto:randyventures06@gmail.com?subject=RentLedger%20Updates">Get updates</a>
-              <a class="btn secondary" href="#features">See features</a>
-              <span class="btn disabled" aria-disabled="true">App Store (Coming soon)</span>
+              <a class="btn primary" href="https://apps.apple.com/us/app/id6758280423">Download on the App Store</a>
+              <a class="btn secondary" href="#features">See what's inside</a>
             </div>
-            <div class="hero-note">
-              <span class="pill">Privacy-first</span>
-              <span>Data stays on your device by default.</span>
+            <p class="price-note"><strong>$9.99 once.</strong> No subscription, no account, no cloud.</p>
+            <div class="badges">
+              <span class="badge">Works fully offline</span>
+              <span class="badge">No sign-in required</span>
+              <span class="badge">Data stays on your device</span>
             </div>
-            <p class="subhead">Planned price: $19.99 one-time on the App Store.</p>
           </div>
-          <div class="hero-card">
-            <div class="hero-card-inner">
-              <p class="card-label">At-a-glance</p>
-              <h2>Know your numbers in seconds.</h2>
+          <figure class="hero-device">
+            <img src="assets/hero-device.png" alt="Rental Manager dashboard showing rent collected, expenses, mortgage, and net cash flow for July 2026">
+          </figure>
+        </div>
+      </section>
+
+      <section id="why" class="section tinted">
+        <div class="container">
+          <div class="section-head">
+            <h2>Built the opposite way from everything else</h2>
+            <p>
+              Rental software is mostly cloud platforms that charge every month and want an account
+              before they'll show you your own numbers. This isn't that.
+            </p>
+          </div>
+          <div class="compare">
+            <div class="compare-col theirs">
+              <h3>Typical rental apps</h3>
               <ul>
-                <li>Track rent, expenses, and repairs in one place.</li>
-                <li>Stay ready for tax season with monthly totals.</li>
-                <li>Capture notes the moment something changes.</li>
+                <li>Monthly or yearly subscription, forever</li>
+                <li>Account required before you can start</li>
+                <li>Your portfolio lives on someone's server</li>
+                <li>Tax export locked behind a higher tier</li>
+                <li>Useless without a signal</li>
+              </ul>
+            </div>
+            <div class="compare-col ours">
+              <h3>Rental Manager</h3>
+              <ul>
+                <li>$9.99 one time — that's the whole price</li>
+                <li>Open it and start; there's nothing to sign up for</li>
+                <li>Everything stays on your device</li>
+                <li>Schedule E packets included, not upsold</li>
+                <li>Works on a plane, in a basement, anywhere</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container split">
-          <div>
-            <h2>Spreadsheets were not built for rentals.</h2>
-            <p>
-              RentLedger replaces the messy mix of tabs, receipts, and sticky notes with a clear, single workspace that keeps
-              every property organized.
-            </p>
-          </div>
-          <ul class="problem-list">
-            <li>Messy spreadsheets</li>
-            <li>Lost receipts and notes</li>
-            <li>Manual tracking during tax season</li>
-          </ul>
-        </div>
-      </section>
-
       <section id="features" class="section">
         <div class="container">
           <div class="section-head">
-            <h2>Features that keep rentals on track</h2>
-            <p>Everything you need to log, review, and understand your rental performance in minutes.</p>
+            <h2>Everything a self-managing landlord actually needs</h2>
+            <p>Rent and paperwork on one side, real investment math on the other.</p>
           </div>
           <div class="cards">
             <article class="card">
-              <h3>Properties and units</h3>
-              <p>Keep each property cleanly separated, with space for unit details.</p>
+              <div class="card-icon">📊</div>
+              <h3>Know your real return</h3>
+              <p>Cap rate, cash-on-cash, equity, return on equity, operating expense ratio, GRM, and the 1% rule — per property and across the portfolio.</p>
             </article>
             <article class="card">
-              <h3>Income and expense tracking</h3>
-              <p>Capture rent, maintenance, and utilities with quick entries.</p>
+              <div class="card-icon">📈</div>
+              <h3>See the whole year</h3>
+              <p>A 12-month chart of rent collected against expenses and mortgage payments, with your net cash flow on top. Tap any month for detail.</p>
             </article>
             <article class="card">
-              <h3>Notes for tenants and repairs</h3>
-              <p>Log conversations, inspections, and fixes without hunting for paper.</p>
+              <div class="card-icon">🧾</div>
+              <h3>Tax season, already done</h3>
+              <p>Every expense sorted onto its real IRS Schedule E line, per property, per year — with depreciation and mortgage interest split out. Export a PDF packet or raw CSV.</p>
             </article>
             <article class="card">
-              <h3>Quick totals and monthly views</h3>
-              <p>See where money goes and how each property performs.</p>
+              <div class="card-icon">🏠</div>
+              <h3>Rent, leases, and tenants</h3>
+              <p>Monthly rent charges created automatically. Partial payments, balances, overdue tracking, PDF receipts, and full tenant statements.</p>
             </article>
             <article class="card">
-              <h3>Privacy-first</h3>
-              <p>Your data is stored on device by default, not on a third-party server.</p>
+              <div class="card-icon">🔔</div>
+              <h3>Never miss what costs money</h3>
+              <p>On-device reminders for rent due, late rent, lease renewals at 60 and 30 days, mortgage payments, and security deposit deadlines.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">🔧</div>
+              <h3>Maintenance and vendors</h3>
+              <p>Work orders with costs, priorities, and photos. Room-by-room move-in and move-out inspections. Vendor insurance, W-9, and 1099 details in one place.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">🚗</div>
+              <h3>Mileage most landlords forget</h3>
+              <p>Log trips to showings, inspections, and repairs at the IRS standard rate. Trips tied to a property flow straight into that property's deduction.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">🔐</div>
+              <h3>Security deposits done right</h3>
+              <p>Record the move-out, itemize deductions, watch the countdown for your state's deadline, and generate the statement your tenant is owed.</p>
+            </article>
+            <article class="card">
+              <div class="card-icon">📷</div>
+              <h3>Receipts that back you up</h3>
+              <p>Scan with the camera or attach photos and PDFs to any expense or lease. A deduction with a receipt behind it is one you can defend.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section id="screenshots" class="section">
+      <section id="screenshots" class="section tinted">
         <div class="container">
           <div class="section-head">
-            <h2>Screenshots</h2>
-            <p>Take a peek at RentLedger in action. Screens will appear here as they are ready.</p>
+            <h2>A look inside</h2>
+            <p>Tap any screen to see it full size.</p>
           </div>
           <div class="shots">
-            <figure class="shot">
-              <a href="assets/screen-1.png" target="_blank" rel="noopener">
-                <img src="assets/screen-1.png" alt="RentLedger screenshot 1">
-              </a>
-            </figure>
-            <figure class="shot">
-              <a href="assets/screen-2.png" target="_blank" rel="noopener">
-                <img src="assets/screen-2.png" alt="RentLedger screenshot 2">
-              </a>
-            </figure>
-            <figure class="shot">
-              <a href="assets/screen-3.png" target="_blank" rel="noopener">
-                <img src="assets/screen-3.png" alt="RentLedger screenshot 3">
-              </a>
-            </figure>
-            <figure class="shot">
-              <a href="assets/screen-4.png" target="_blank" rel="noopener">
-                <img src="assets/screen-4.png" alt="RentLedger screenshot 4">
-              </a>
-            </figure>
-            <figure class="shot">
-              <a href="assets/screen-5.png" target="_blank" rel="noopener">
-                <img src="assets/screen-5.png" alt="RentLedger screenshot 5">
-              </a>
-            </figure>
+            <figure class="shot"><a href="assets/01-dashboard.png" target="_blank" rel="noopener"><img src="assets/01-dashboard.png" alt="Dashboard with rent collected, expenses, mortgage, net cash flow, and a 12-month chart" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/03-returns.png" target="_blank" rel="noopener"><img src="assets/03-returns.png" alt="Returns screen showing cap rate, cash-on-cash return, equity, and appreciation" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/04-schedule-e.png" target="_blank" rel="noopener"><img src="assets/04-schedule-e.png" alt="Schedule E summary with rents received, total deductions, and net taxable income" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/02-trend.png" target="_blank" rel="noopener"><img src="assets/02-trend.png" alt="Twelve month trend of collected rent, costs, and net cash flow" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/08-expenses.png" target="_blank" rel="noopener"><img src="assets/08-expenses.png" alt="Expense list organized by category with receipts attached" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/05-maintenance.png" target="_blank" rel="noopener"><img src="assets/05-maintenance.png" alt="Maintenance work orders with vendor, cost, priority, and status" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/06-inspections.png" target="_blank" rel="noopener"><img src="assets/06-inspections.png" alt="Property inspection with room-by-room notes and photos" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/07-vendors.png" target="_blank" rel="noopener"><img src="assets/07-vendors.png" alt="Vendor records with contact, insurance, W-9, and 1099 information" loading="lazy"></a></figure>
+            <figure class="shot"><a href="assets/09-deposit.png" target="_blank" rel="noopener"><img src="assets/09-deposit.png" alt="Security deposit disposition with itemized deductions and deadline countdown" loading="lazy"></a></figure>
           </div>
         </div>
       </section>
@@ -150,53 +171,72 @@
         <div class="container">
           <div class="section-head">
             <h2>How it works</h2>
-            <p>A simple workflow that feels like it was built for your day-to-day.</p>
+            <p>Nothing to configure before you get value out of it.</p>
           </div>
           <ol class="steps">
             <li>
-              <h3>Add your property</h3>
-              <p>Start with an address, a unit name, or whatever helps you stay organized.</p>
+              <h3>Add a property</h3>
+              <p>Address, units, purchase price, and mortgage. Or explore with the sample portfolio first.</p>
             </li>
             <li>
-              <h3>Log income and expenses</h3>
-              <p>Add rent, repairs, and notes as they happen.</p>
+              <h3>Log as you go</h3>
+              <p>Rent posts automatically each month. Snap receipts for expenses, log mileage after a trip.</p>
             </li>
             <li>
-              <h3>Review totals anytime</h3>
-              <p>See monthly views that make tax prep feel calm.</p>
+              <h3>Check your returns</h3>
+              <p>Cap rate and cash flow update as you enter data. No spreadsheet, no month-end ritual.</p>
+            </li>
+            <li>
+              <h3>Export at tax time</h3>
+              <p>Generate the Schedule E packet, hand it to your accountant, and be done.</p>
             </li>
           </ol>
         </div>
       </section>
 
-      <section id="faq" class="section">
+      <section id="faq" class="section tinted">
         <div class="container">
           <div class="section-head">
-            <h2>FAQ</h2>
-            <p>Quick answers before you download.</p>
+            <h2>Questions</h2>
           </div>
           <div class="faq">
             <details open>
-              <summary>Is my data private?</summary>
-              <p>Data is stored on your device and not shared by default.</p>
+              <summary>Is there a subscription?</summary>
+              <p>No. It's $9.99 once on the App Store and that's the entire cost. No tiers, no add-ons, no renewal.</p>
             </details>
             <details>
-              <summary>Can I track multiple properties?</summary>
-              <p>Yes.</p>
+              <summary>Do I need to create an account?</summary>
+              <p>No. There's no sign-in, no email, and no server. Open the app and start entering properties.</p>
             </details>
             <details>
-              <summary>Does it support iCloud sync?</summary>
-              <p>Planned as an optional future feature.</p>
+              <summary>Where is my data stored?</summary>
+              <p>On your device. The app works completely offline and makes local backups you control. Nothing is uploaded anywhere.</p>
             </details>
             <details>
-              <summary>How much will it cost?</summary>
-              <p>Planned price is $19.99 as a one-time purchase.</p>
+              <summary>Does it sync between devices?</summary>
+              <p>Not currently. Because everything is stored locally with no account, your portfolio lives on the device you enter it on. Use the local backup if you switch phones.</p>
             </details>
             <details>
-              <summary>When will it be available?</summary>
-              <p>Submitting to the App Store soon.</p>
+              <summary>Can I track more than one property?</summary>
+              <p>Yes — as many properties and units as you want, with returns calculated per property and across the whole portfolio.</p>
+            </details>
+            <details>
+              <summary>Will this do my taxes for me?</summary>
+              <p>No. It organizes your records into IRS Schedule E categories and exports a packet, which makes filing far easier. It isn't tax or legal advice — confirm your filing with a qualified preparer.</p>
+            </details>
+            <details>
+              <summary>Does it work on iPad?</summary>
+              <p>Yes. The app runs on iPhone and iPad from the same purchase.</p>
             </details>
           </div>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="container">
+          <h2>Stop guessing what your rentals earn.</h2>
+          <p>One purchase. No subscription, no account, no cloud.</p>
+          <a class="btn primary" href="https://apps.apple.com/us/app/id6758280423">Download on the App Store — $9.99</a>
         </div>
       </section>
     </main>
@@ -204,31 +244,16 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>
-          <h3>RentLedger</h3>
-          <p>Questions? Email <a href="mailto:randyventures06@gmail.com">randyventures06@gmail.com</a>.</p>
+          <h3>Rental Manager</h3>
+          <p>Questions? Email <a href="mailto:torres.realestatemanagement@gmail.com">torres.realestatemanagement@gmail.com</a>.</p>
         </div>
         <div class="footer-links">
-          <a href="privacy.html">Privacy Policy</a>
+          <a href="https://apps.apple.com/us/app/id6758280423">App Store</a>
+          <a href="privacy.html">Privacy</a>
           <a href="terms.html">Terms</a>
         </div>
       </div>
-      <p class="footer-meta">Copyright 2026 RentLedger. All rights reserved.</p>
+      <p class="footer-meta">© 2026 Randy Ventures. All rights reserved.</p>
     </footer>
-
-    <script>
-      const shots = document.querySelectorAll('.shot img');
-      shots.forEach((img) => {
-        const handleMissing = () => {
-          const shot = img.closest('.shot');
-          if (!shot) return;
-          shot.classList.add('missing');
-          img.remove();
-        };
-        img.addEventListener('error', handleMissing);
-        if (img.complete && img.naturalWidth === 0) {
-          handleMissing();
-        }
-      });
-    </script>
   </body>
 </html>
